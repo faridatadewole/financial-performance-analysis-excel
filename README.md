@@ -43,6 +43,8 @@ Key Findings
 
 Dashboard Preview
 
+![Financial Performance Analysis Dashboard](./Picture1.png)
+
 Project Structure
 
 financial-performance-analysis-excel/
